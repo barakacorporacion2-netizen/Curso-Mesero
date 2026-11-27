@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#55611D">
+  <meta name="description" content="Curso Báraka: Mesero. Formación en servicio al comensal, higiene, protocolo y alimentos y bebidas.">
+  <title>Mesero | Formación Báraka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Mesero.css">
+  <script src="Mesero.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Báraka, inicio">
+      <img src="logo-baraka.png" alt="Corporación Báraka" class="brand-logo">
+      <span>FORMACIÓN <b>BÁRAKA</b></span>
+    </a>
+    <a class="back-link" href="https://barakacorporacion2-netizen.github.io/BarakaWebTech/servicios/servicios.html">← Volver a cursos</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="eyebrow">FORMACIÓN Y CAPACITACIÓN</span>
+        <h1>Mesero</h1>
+        <p class="hero-lead">Aprende a ofrecer un servicio atento, organizado y de calidad, cuidando cada detalle de la experiencia del comensal.</p>
+        <div class="hero-meta">
+          <span>◷ <strong>42 horas</strong></span>
+          <span>▤ <strong>4 niveles</strong></span>
+          <span>✓ <strong>Evaluaciones por nivel</strong></span>
+        </div>
+        <a class="primary-btn" href="#ruta">Comenzar capacitación <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="plate plate-back"></div><div class="plate plate-front"></div>
+        <div class="fork">♜</div><div class="spark">✦</div>
+        <div class="art-label">SERVICIO<br><b>CON EXCELENCIA</b></div>
+      </div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div>
+        <span class="section-kicker">BIENVENIDO</span>
+        <h2>Una buena experiencia comienza con un buen servicio</h2>
+      </div>
+      <p>En esta capacitación conocerás las funciones del personal de servicio, las prácticas de higiene, la preparación del comedor, la atención de pedidos y las técnicas necesarias para responder a diferentes situaciones durante la jornada.</p>
+    </section>
+
+    <section class="progress-section section-wrap">
+      <div class="progress-heading">
+        <div><span class="section-kicker">TU PROCESO</span><h2>Mi avance</h2></div>
+        <strong id="progressPercent">0%</strong>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <p id="progressMessage" class="muted">Completa las lecciones y aprueba las evaluaciones para avanzar.</p>
+    </section>
+
+    <section class="course-layout section-wrap" id="ruta">
+      <aside class="level-sidebar">
+        <span class="section-kicker">RUTA DE APRENDIZAJE</span>
+        <h2>Contenido del curso</h2>
+        <div id="levelNavigation" class="level-navigation"></div>
+        <div class="sidebar-note"><span>✦</span><p>Avanza a tu ritmo. Tu progreso se guarda en este dispositivo.</p></div>
+      </aside>
+      <section class="lesson-area">
+        <div id="levelContent"></div>
+      </section>
+    </section>
+
+    <section class="completion section-wrap">
+      <div class="completion-icon">✓</div>
+      <div><span class="section-kicker">META DE APRENDIZAJE</span><h2>Completa los cuatro niveles</h2><p>Al aprobar todas las evaluaciones habrás finalizado la ruta formativa de Mesero.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#inicio"><img src="logo-baraka.png" alt="Corporación Báraka" class="brand-logo"><span>FORMACIÓN <b>BÁRAKA</b></span></a>
+    <p>Aprender para crecer · Formación para el trabajo y la vida</p>
+  </footer>
+</body>
+</html>
